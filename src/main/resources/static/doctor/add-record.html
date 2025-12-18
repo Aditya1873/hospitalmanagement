@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Medical Record</title>
+
+    <!-- CSS INSIDE SAME FILE -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        h2 {
+            text-align: center;
+            padding: 20px;
+            background-color: #1e8449; /* Doctor theme */
+            color: white;
+            margin: 0;
+            font-size: 26px;
+        }
+
+        .form-container {
+            max-width: 550px;
+            background-color: white;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        label {
+            font-weight: 600;
+            color: #333;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 20px;
+            font-size: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            outline: none;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 90px;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #27ae60;
+            box-shadow: 0 0 5px rgba(39,174,96,0.4);
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            font-size: 16px;
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #1e8449;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Add Medical Record</h2>
+
+<div class="form-container">
+
+    <label>Appointment ID:</label>
+    <input type="number" id="appointmentId">
+
+    <label>Diagnosis:</label>
+    <input type="text" id="diagnosis">
+
+    <label>Treatment:</label>
+    <input type="text" id="treatment">
+
+    <label>Prescription:</label>
+    <input type="text" id="prescription">
+
+    <label>Tests:</label>
+    <input type="text" id="tests">
+
+    <label>Notes:</label>
+    <textarea id="notes"></textarea>
+
+    <button onclick="addMedicalRecord()">Submit Record</button>
+
+</div>
+
+<script src="/js/doctor/add-record.js"></script>
+
+</body>
+</html>

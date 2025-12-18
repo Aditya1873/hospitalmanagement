@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor Profile</title>
+
+    <!-- CSS INSIDE THIS FILE -->
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        h2 {
+            text-align: center;
+            padding: 20px;
+            background-color: #1e8449; /* Doctor theme */
+            color: white;
+            margin: 0;
+            font-size: 26px;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 40px auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .container p {
+            font-size: 16px;
+            margin: 15px 0;
+            color: #333;
+        }
+
+        .container strong {
+            color: #1e8449;
+        }
+
+        #toggleAvailabilityBtn {
+            width: 100%;
+            margin-top: 25px;
+            padding: 12px;
+            font-size: 16px;
+            background-color: #27ae60;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        #toggleAvailabilityBtn:hover {
+            background-color: #1e8449;
+        }
+
+        /* Availability status */
+        #doctorAvailable {
+            font-weight: bold;
+        }
+
+        .available {
+            color: green;
+        }
+
+        .not-available {
+            color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Doctor Profile</h2>
+
+<div class="container">
+
+    <p><strong>Name:</strong> <span id="doctorName"></span></p>
+    <p><strong>Email:</strong> <span id="doctorEmail"></span></p>
+    <p><strong>Specialization:</strong> <span id="doctorSpecialization"></span></p>
+    <p><strong>Experience:</strong> <span id="doctorExperience"></span> years</p>
+    <p><strong>Phone:</strong> <span id="doctorPhone"></span></p>
+    <p><strong>Available:</strong> <span id="doctorAvailable"></span></p>
+
+    <button id="toggleAvailabilityBtn">Toggle Availability</button>
+
+</div>
+
+<script src="/js/doctor/doctor-profile.js"></script>
+
+</body>
+</html>

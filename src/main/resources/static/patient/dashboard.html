@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Patient Dashboard</title>
+
+    <!-- CSS INSIDE SAME FILE -->
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f4f6f9;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 24px;
+            background: linear-gradient(90deg, #2e86c1, #3498db);
+            color: white;
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+
+        .dashboard-menu {
+            max-width: 900px;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            padding: 20px;
+        }
+
+        .dashboard-menu a {
+            text-decoration: none;
+            background-color: #ffffff;
+            padding: 28px 20px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: 500;
+            color: #2e86c1;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+            transition: all 0.3s ease;
+        }
+
+        .dashboard-menu a:hover {
+            background-color: #3498db;
+            color: #ffffff;
+            transform: translateY(-6px);
+            box-shadow: 0 10px 22px rgba(0,0,0,0.2);
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 24px;
+                padding: 18px;
+            }
+
+            .dashboard-menu a {
+                font-size: 16px;
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Patient Dashboard</h1>
+
+<div class="dashboard-menu">
+    <a href="/patient/profile.html">My Profile</a>
+    <a href="/patient/doctors.html">Doctors</a>
+    <a href="/patient/book-appointment.html">Book Appointment</a>
+    <a href="/patient/appointments.html">My Appointments</a>
+</div>
+
+</body>
+</html>

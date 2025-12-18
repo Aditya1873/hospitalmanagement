@@ -1,0 +1,25 @@
+.doctor-header {
+    background: #198754;
+    padding: 15px;
+    color: white;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.status-pill {
+    padding: 5px 10px;
+    border-radius: 5px;
+    color: white;
+}
+
+.status-confirmed {
+    background: #28a745;
+}
+
+.status-pending {
+    background: #ffc107;
+}
+
+.status-rejected {
+    background: #dc3545;
+}
